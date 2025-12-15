@@ -1,0 +1,17 @@
+<%- include('layout', { body: '' }) %>
+
+<h3>Student Details</h3>
+<ul class="list-group">
+  <li class="list-group-item"><strong>Name:</strong> <%= student.name %></li>
+  <li class="list-group-item"><strong>Age:</strong> <%= student.age %></li>
+  <li class="list-group-item">
+    <strong>Course:</strong> <%= student.course %>
+  </li>
+  <li class="list-group-item">
+    <strong>Email:</strong> <%= student.email || '-' %>
+  </li>
+  <li class="list-group-item">
+    <strong>Created At:</strong> <%= student.createdAt.toDateString() %>
+  </li>
+</ul>
+<a href="/students" class="btn btn-secondary mt-3">Back to List</a>

@@ -1,0 +1,19 @@
+<h2>Student List</h2>
+<table border="1">
+  <thead>
+    <tr>
+      <th>ID</th><th>Name</th><th>Course</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% students.forEach(e => { %>
+      <tr>
+        <td><%= e.id %></td>
+        <td><%= e.name %></td>
+        <td><%= e.course %></td>
+      </tr>
+    <% }) %>
+  </tbody>
+</table>
+<a href="/students/add/new">Add Student</a>
+<a href="/auth/logout">Logout</a>
